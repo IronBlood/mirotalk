@@ -1,0 +1,9 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    target-branch: patched
+    exclude-paths:
+      - ".github/workflows/ci.yml"
+    schedule:
+      interval: monthly
